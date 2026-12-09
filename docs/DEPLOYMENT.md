@@ -14,7 +14,14 @@ The application opens at an analytics overview, with five functional views:
 
 - **Overview:** actual full-dataset totals, monthly trends, borough/category rankings.
 - **Explore:** month, borough and category filters; searchable, sortable category
-  table with pagination; CSV export using the selected filters.
+  table with pagination; CSV export using the selected filters. Copy selection
+  link opens Explore with the same date range, borough, and request category
+  for another visitor; table search and sort are not part of the aggregate query.
+  Unknown or out-of-range link filters fall back to valid defaults. Links select
+  filters in the currently deployed snapshot, not a permanently pinned revision.
+  The share disclosure and copy/check feedback adapt the
+  [Origin UI share popover pattern on 21st.dev](https://21st.dev/@originui/components/popover/share)
+  to native HTML without extra frontend dependencies.
 - **Forecast:** real model inference, source freshness, held-out evaluation and
   supported historical target date.
 - **Data quality:** actual source anomalies alongside independent global count
